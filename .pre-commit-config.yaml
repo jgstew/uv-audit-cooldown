@@ -108,7 +108,7 @@ repos:
         stages: [pre-push, manual]
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 02747c5f318750b3c3ccfc1d83dd787b35d6c078 # 0.13.3
+    rev: 81f5f4cd875cc74ecfdfae601ae47d3fd200ad8d # 0.13.10
     hooks:
       - id: uv-lock
 
